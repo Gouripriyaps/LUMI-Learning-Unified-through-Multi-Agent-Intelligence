@@ -1,0 +1,27 @@
+{
+  "sample_study_plan": {
+    "title": "Weekly Study Plan - Exam Preparation",
+    "subjects": ["Mathematics", "Physics", "Chemistry"],
+    "daily_hours": 5,
+    "exam_dates": {
+      "Mathematics": "2026-07-15",
+      "Physics": "2026-07-18",
+      "Chemistry": "2026-07-20"
+    },
+    "schedule": {
+      "Monday": [
+        {"time": "09:00-10:30", "subject": "Mathematics", "topic": "Calculus - Integration", "type": "study"},
+        {"time": "10:30-10:45", "subject": "Break", "topic": "Stretch and hydrate", "type": "break"},
+        {"time": "10:45-12:00", "subject": "Physics", "topic": "Mechanics - Newton's Laws", "type": "study"},
+        {"time": "14:00-15:00", "subject": "Chemistry", "topic": "Organic Chemistry - Hydrocarbons", "type": "study"},
+        {"time": "15:00-15:30", "subject": "Mathematics", "topic": "Practice Problems", "type": "practice"}
+      ]
+    },
+    "weekly_goals": [
+      "Complete Calculus Chapter 5",
+      "Solve 20 Physics problems",
+      "Review Organic Chemistry reactions",
+      "Take 2 practice quizzes"
+    ]
+  }
+}
