@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌟 LUMI — Learning Unified through Multi-agent Intelligence
 
 ### Your AI Study Bestie for Learning, Wellness, and Exam Success
@@ -220,3 +221,7 @@ This project is built for the Kaggle AI Agents Capstone competition.
 - [FastMCP](https://github.com/jlowin/fastmcp) — MCP server framework
 - [Streamlit](https://streamlit.io) — Frontend framework
 - [Google Gemini](https://ai.google.dev) — LLM backbone
+=======
+# LUMI-Learning-Unified-through-Multi-Agent-Intelligence
+LUMI (Learning Unified through Multi-Agent Intelligence) is an AI-powered study companion built with Google ADK and Gemini 2.5 Flash that combines personalized learning, study planning, progress tracking, wellness support, and gamification to help students achieve their academic goals.
+>>>>>>> dc9ed93edecd9085cf735401d37ea4c600dc03ce
